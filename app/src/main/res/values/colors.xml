@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1E3A5F</color>
+    <color name="primary_dark">#142A45</color>
+    <color name="accent">#198754</color>
+    <color name="allowed">#198754</color>
+    <color name="blocked">#DC3545</color>
+    <color name="exception">#E0A800</color>
+    <color name="notfound">#FD7E14</color>
+</resources>
